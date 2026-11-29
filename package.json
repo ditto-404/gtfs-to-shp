@@ -19,7 +19,7 @@
     "node": ">=20"
   },
   "scripts": {
-    "test": "node --test tests/*.test.mjs",
+    "test": "node --test tests/cli.test.mjs tests/convert.test.mjs tests/csv.test.mjs tests/fields.test.mjs tests/geojson.test.mjs tests/shapefile.test.mjs",
     "samples": "node scripts/build-samples.mjs"
   },
   "dependencies": {
