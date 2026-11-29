@@ -1,0 +1,2 @@
+agency_id,agency_name,agency_url,agency_timezone,agency_lang
+SAMPLE,샘플시 버스(가상),https://example.com/,Asia/Seoul,ko

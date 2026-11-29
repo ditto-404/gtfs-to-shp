@@ -1,0 +1,5 @@
+route_id,service_id,trip_id,trip_headsign,direction_id,shape_id
+R10,WK,T101_1,경복궁,0,SH_101_A
+R10,WK,T101_2,중앙역,1,SH_101_B
+R10,WK,T101_3,경복궁,0,SH_101_A
+R20,WK,TN26_1,동대문,0,SH_N26
